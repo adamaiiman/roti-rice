@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Roti dan Rice Restaurant</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    /* ===== STICKY WRAPPER ===== */
+    .sticky-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 9999;
+    }
+
+    /* HEADER */
+    header {
+      background: #333;
+      color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    /* NAV BAR */
+    nav {
+      background: #333;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      position: relative;
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 10px 5px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      color: #f4b41a;
+    }
+
+    /* DROPDOWN */
+    nav ul li ul {
+      display: none;
+      position: absolute;
+      top: 40px;
+      left: 0;
+      background: #444;
+      list-style: none;
+      padding: 0;
+      min-width: 200px;
+      z-index: 1000;
+    }
+
+    nav ul li ul li a {
+      padding: 10px 15px;
+      font-weight: normal;
+    }
+
+    nav ul li ul li a:hover {
+      background: #f4b41a;
+      color: #000;
+    }
+
+    nav ul li:hover ul {
+      display: block;
+    }
+
+    /* CONTENT */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 900px) {
+      .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .menu-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .menu-card h3 {
+      margin: 15px 0 5px;
+    }
+
+    .menu-card p {
+      padding: 0 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .price {
+      margin: 15px 0 20px;
+      font-weight: bold;
+      color: #f4b41a;
+      font-size: 18px;
+    }
+
+    .btn-home {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 12px 25px;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .btn-home:hover {
+      background: #000;
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== STICKY HEADER + NAV ===== -->
+  <div class="sticky-wrapper">
+
+    <!-- HEADER -->
+    <header>
+      <h1>Our Menu</h1>
+      <p>Discover our signature dishes</p>
+    </header>
+
+    <!-- MAIN NAVIGATION -->
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <li>
+          <a href="menu.html">Menu ▾</a>
+          <ul>
+            <li><a href="menu.html">Signature Dish</a></li>
+            <li><a href="siam.html">Thai Food</a></li>
+            <li><a href="western.html">Western</a></li>
+            <li><a href="pastries.html">Pastries</a></li>
+            <li><a href="drinks.html">Drinks</a></li>
+          </ul>
+        </li>
+
+        <li><a href="background.html">About Us</a></li>
+        <li><a href="promo.html">Special Promo</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="review.html">Customer Review</a></li>
+        <li><a href="booking.html">Booking</a></li>
+
+        <li>
+          <a href="contact.html">Contact Us ▾</a>
+          <ul>
+            <li><a href="https://www.tiktok.com/@roti.rice" target="_blank">TikTok</a></li>
+            <li><a href="https://www.instagram.com/rotidanrice" target="_blank">Instagram</a></li>
+            <li><a href="https://www.facebook.com" target="_blank">Facebook</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <!-- SIGNATURE DISHES -->
+  <section>
+    <h2>Signature Dishes</h2>
+
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <img src="signature1.jpg">
+        <h3>Signature Grilled Chicken</h3>
+        <p>Perfectly grilled chicken marinated with special seasoning.</p>
+        <div class="price">RM 30.90</div>
+      </div>
+
+      <div class="menu-card">
+        <img src="signature2.jpg">
+        <h3>Meat Fried Rice</h3>
+        <p>Flavorful fried rice with tender meat and vegetables.</p>
+        <div class="price">RM 10.90</div>
+      </div>
+
+      <div class="menu-card">
+        <img src="signature3.jpg">
+        <h3>Tomyum Seafood</h3>
+        <p>Spicy and sour Thai soup with fresh seafood.</p>
+        <div class="price">RM 8.90</div>
+      </div>
+
+      <div class="menu-card">
+        <img src="signature4.jpg">
+        <h3>Mushroom Soup</h3>
+        <p>Creamy mushroom soup served warm.</p>
+        <div class="price">RM 6.90</div>
+      </div>
+
+      <div class="menu-card">
+        <img src="signature5.jpg">
+        <h3>Chicken Chop</h3>
+        <p>Crispy chicken chop served with special sauce.</p>
+        <div class="price">RM 15.90</div>
+      </div>
+
+      <div class="menu-card">
+        <img src="signature6.jpg">
+        <h3>Soy-Sauce Fried Noodle</h3>
+        <p>Savory noodles cooked with soy sauce.</p>
+        <div class="price">RM 9.90</div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;">
+      <a href="index.html" class="btn-home">⬅ Back to Homepage</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Roti dan Rice Restaurant. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

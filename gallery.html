@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gallery | Roti dan Rice</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f9f9f9;
+  line-height:1.6;
+}
+
+/* FIXED HEADER + NAV */
+.header-wrapper{
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:999;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+  url('https://images.unsplash.com/photo-1552566626-52f8b828add9') center/cover no-repeat;
+  color:#fff;
+  padding:60px 20px;
+  text-align:center;
+}
+
+header h1{
+  font-size:42px;
+  margin-bottom:10px;
+}
+
+header p{font-size:18px;}
+
+/* NAV */
+nav{background:#333;}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  padding:0;
+  margin:0;
+}
+
+nav ul li{
+  position:relative;
+  margin:0 15px;
+}
+
+nav ul li a{
+  display:block;
+  padding:10px 5px;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav ul li a:hover{color:#f4b41a;}
+
+/* DROPDOWN */
+nav ul li ul{
+  display:none;
+  position:absolute;
+  top:40px;
+  left:0;
+  background:#444;
+  list-style:none;
+  padding:0;
+  min-width:200px;
+  z-index:1000;
+}
+
+nav ul li:hover ul{display:block;}
+
+nav ul li ul li a{
+  padding:10px 15px;
+  font-weight:normal;
+}
+
+nav ul li ul li a:hover{
+  background:#f4b41a;
+  color:#000;
+}
+
+/* CONTENT OFFSET */
+section{
+  max-width:1100px;
+  margin:300px auto 40px;
+  padding:50px 20px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+  color:#333;
+}
+
+/* GALLERY GRID */
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+@media(max-width:900px){
+  .gallery-grid{grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:600px){
+  .gallery-grid{grid-template-columns:1fr;}
+}
+
+.gallery-card{
+  background:#fff;
+  border-radius:8px;
+  box-shadow:0 2px 10px rgba(0,0,0,.1);
+  overflow:hidden;
+  transition:transform .3s ease;
+}
+
+.gallery-card:hover{transform:translateY(-6px);}
+
+.gallery-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.gallery-card .content{
+  padding:15px;
+  text-align:center;
+}
+
+.gallery-card h3{
+  margin:10px 0 5px;
+  color:#333;
+}
+
+.gallery-card p{
+  font-size:14px;
+  color:#555;
+}
+
+/* BUTTON */
+.btn-home{
+  display:inline-block;
+  margin-top:40px;
+  padding:12px 25px;
+  background:#f4b41a;
+  color:#000;
+  text-decoration:none;
+  border-radius:5px;
+  font-weight:bold;
+}
+
+.btn-home:hover{background:#e0a800;}
+
+footer{
+  background:#222;
+  color:#ccc;
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header-wrapper">
+<header>
+  <h1>Roti dan Rice Gallery</h1>
+  <p>A glimpse of our food, place, and dining experience</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+
+<li>
+  <a href="menu.html">Menu ▾</a>
+  <ul>
+    <li><a href="menu.html">Signature Dish</a></li>
+    <li><a href="siam.html">Thai Food</a></li>
+    <li><a href="western.html">Western</a></li>
+    <li><a href="pastries.html">Pastries</a></li>
+    <li><a href="drinks.html">Drinks</a></li>
+  </ul>
+</li>
+
+<li><a href="background.html">About Us</a></li>
+<li><a href="promo.html">Special Promo</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="review.html">Customer Review</a></li>
+<li><a href="booking.html">Booking</a></li>
+
+<li>
+  <a href="contact.html">Contact Us ▾</a>
+  <ul>
+    <li><a href="https://www.tiktok.com/@roti.rice" target="_blank">TikTok</a></li>
+    <li><a href="https://www.instagram.com/rotidanrice" target="_blank">Instagram</a></li>
+  </ul>
+</li>
+</ul>
+</nav>
+</div>
+
+<section>
+<h2>Restaurant Moments</h2>
+
+<div class="gallery-grid">
+
+<div class="gallery-card">
+<img src="gallery2.jpg">
+<div class="content">
+<h3>Restaurant Interior</h3>
+<p>A cozy and comfortable interior designed for a pleasant dining experience.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<img src="siam7.jpg">
+<div class="content">
+<h3>Food Presentation</h3>
+<p>Beautifully presented dishes prepared by our experienced chefs.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<img src="gallery1.jpg">
+<div class="content">
+<h3>Dining Experience</h3>
+<p>Enjoy a warm and welcoming atmosphere with family and friends.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<img src="signature1.jpg">
+<div class="content">
+<h3>Signature Dish</h3>
+<p>One of our signature dishes made with fresh and quality ingredients.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<img src="promo6.jpg">
+<div class="content">
+<h3>Main Course</h3>
+<p>A variety of main courses to satisfy every customer’s taste.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<img src="roti2.jpg">
+<div class="content">
+<h3>Desserts</h3>
+<p>Sweet desserts that perfectly complete your dining experience.</p>
+</div>
+</div>
+
+</div>
+
+<div style="text-align:center">
+<a href="index.html" class="btn-home">⬅ Back to Homepage</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Roti dan Rice Restaurant. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

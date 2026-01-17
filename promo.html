@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Promotion | Roti dan Rice</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f9f9f9;
+  line-height:1.6;
+}
+
+/* FIXED HEADER + NAV */
+.header-wrapper{
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:999;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+  url('https://images.unsplash.com/photo-1528605248644-14dd04022da1') center/cover no-repeat;
+  color:#fff;
+  padding:60px 20px;
+  text-align:center;
+}
+
+header h1{font-size:42px;margin-bottom:10px;}
+header p{font-size:18px;}
+
+/* NAV */
+nav{background:#333;}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  padding:0;
+  margin:0;
+}
+
+nav ul li{
+  position:relative;
+  margin:0 15px;
+}
+
+nav ul li a{
+  display:block;
+  padding:10px 5px;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav ul li a:hover{color:#f4b41a;}
+
+/* DROPDOWN */
+nav ul li ul{
+  display:none;
+  position:absolute;
+  top:40px;
+  left:0;
+  background:#444;
+  min-width:200px;
+  list-style:none;
+  padding:0;
+}
+
+nav ul li:hover ul{display:block;}
+
+nav ul li ul li a{
+  padding:10px 15px;
+  font-weight:normal;
+}
+
+nav ul li ul li a:hover{
+  background:#f4b41a;
+  color:#000;
+}
+
+/* CONTENT OFFSET */
+section{
+  max-width:1100px;
+  margin:260px auto 0;
+  padding:50px 20px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+  color:#333;
+}
+
+/* GRID */
+.promo-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+@media(max-width:900px){
+  .promo-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:600px){
+  .promo-grid{grid-template-columns:1fr;}
+}
+
+/* CARD */
+.promo-card{
+  background:#fff;
+  border-radius:8px;
+  box-shadow:0 2px 10px rgba(0,0,0,.1);
+  overflow:hidden;
+  text-align:center;
+  transition:.3s;
+}
+
+.promo-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.promo-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.promo-card h3{
+  margin:15px 0 5px;
+  color:#333;
+}
+
+.promo-card p{
+  padding:0 15px 15px;
+  font-size:14px;
+  color:#555;
+}
+
+.price{
+  font-size:18px;
+  font-weight:bold;
+  color:#f4b41a;
+  margin-bottom:15px;
+}
+
+/* BUTTON */
+.btn-home{
+  display:inline-block;
+  margin-top:40px;
+  padding:12px 25px;
+  background:#f4b41a;
+  color:#000;
+  text-decoration:none;
+  border-radius:5px;
+  font-weight:bold;
+}
+
+.btn-home:hover{background:#e0a800;}
+
+footer{
+  background:#222;
+  color:#ccc;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header-wrapper">
+<header>
+  <h1>Special Promotion</h1>
+  <p>Save more with our value set meals</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+
+<li>
+  <a href="menu.html">Menu ▾</a>
+  <ul>
+    <li><a href="menu.html">Signature Dish</a></li>
+    <li><a href="siam.html">Thai Food</a></li>
+    <li><a href="western.html">Western</a></li>
+    <li><a href="pastries.html">Pastries</a></li>
+    <li><a href="drinks.html">Drinks</a></li>
+  </ul>
+</li>
+
+<li><a href="background.html">About Us</a></li>
+<li><a href="promo.html">Special Promo</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="review.html">Customer Review</a></li>
+<li><a href="booking.html">Booking</a></li>
+
+<li>
+  <a href="contact.html">Contact Us ▾</a>
+  <ul>
+    <li><a href="https://www.tiktok.com/@roti.rice" target="_blank">TikTok</a></li>
+    <li><a href="https://www.instagram.com/rotidanrice" target="_blank">Instagram</a></li>
+  </ul>
+</li>
+</ul>
+</nav>
+</div>
+
+<section>
+<h2>Our Special Sets</h2>
+
+<div class="promo-grid">
+
+<div class="promo-card">
+  <img src="promo1.jpg">
+  <h3>Family Set</h3>
+  <p>Perfect for family dining. Includes 4 main dishes, 2 side dishes, and 3 drinks.</p>
+  <div class="price">RM 79.90</div>
+</div>
+
+<div class="promo-card">
+  <img src="promo2.jpg">
+  <h3>Couple Set</h3>
+  <p>A romantic set for two. Includes 2 main courses, 1 dessert, and 2 drinks.</p>
+  <div class="price">RM 39.90</div>
+</div>
+
+<div class="promo-card">
+  <img src="promo3.jpg">
+  <h3>Value Set</h3>
+  <p>Best value for money. Includes 1 main dish and 1 drink.</p>
+  <div class="price">RM 10.00</div>
+</div>
+
+<div class="promo-card">
+  <img src="promo4.jpg">
+  <h3>Kids Meal</h3>
+  <p>Healthy, delicious, and fun to eat. A meal your little ones will love.</p>
+  <div class="price">RM 7.00</div>
+</div>
+
+<div class="promo-card">
+  <img src="promo5.jpg">
+  <h3>Western Combo Set</h3>
+  <p>Includes grilled chicken, fries, coleslaw, and a soft drink.</p>
+  <div class="price">RM 15.90</div>
+</div>
+
+<div class="promo-card">
+  <img src="promo6.jpg">
+  <h3>Set Ayam Gepuk</h3>
+  <p>A satisfying Ayam Gepuk served with rice and a drink.</p>
+  <div class="price">RM 15.90</div>
+</div>
+
+</div>
+
+<div style="text-align:center">
+  <a href="index.html" class="btn-home">⬅ Back to Homepage</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Roti dan Rice Restaurant. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+

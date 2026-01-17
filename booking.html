@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking | Roti dan Rice</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    /* ===============================
+       HEADER + NAV (FIXED TOGETHER)
+       =============================== */
+    .top-wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+
+    /* HEADER IMAGE */
+    header {
+      height: 200px;
+      background-image:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('https://images.unsplash.com/photo-1552566626-52f8b828add9');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin-bottom: 5px;
+    }
+
+    header p {
+      font-size: 16px;
+    }
+
+    /* NAVIGATION */
+    nav {
+      background: #333;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      position: relative;
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 14px; /* slightly taller nav */
+      display: block;
+    }
+
+    nav ul li a:hover {
+      color: #f4b41a;
+    }
+
+    /* DROPDOWN */
+    nav ul li ul {
+      display: none;
+      position: absolute;
+      top: 48px;
+      left: 0;
+      background: #444;
+      min-width: 200px;
+    }
+
+    nav ul li ul li a {
+      padding: 10px 15px;
+      font-weight: normal;
+    }
+
+    nav ul li ul li a:hover {
+      background: #f4b41a;
+      color: #000;
+    }
+
+    nav ul li:hover ul {
+      display: block;
+    }
+
+    /* ===============================
+       CONTENT
+       =============================== */
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+      text-align: center;
+      margin-top: 360px; /* EXTRA SPACE bawah header + nav */
+    }
+
+    p {
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    .qr-box {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      display: inline-block;
+    }
+
+    .qr-box img {
+      width: 260px;
+      height: 260px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    .note {
+      font-size: 14px;
+      color: #777;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER + NAV -->
+<div class="top-wrapper">
+
+  <header>
+    <h1>Table Booking</h1>
+    <p>Reserve your table easily with us</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+
+      <li>
+        <a href="menu.html">Menu ▾</a>
+        <ul>
+          <li><a href="menu.html">Signature Dish</a></li>
+          <li><a href="siam.html">Thai Food</a></li>
+          <li><a href="western.html">Western</a></li>
+          <li><a href="pastries.html">Pastries</a></li>
+          <li><a href="drinks.html">Drinks</a></li>
+        </ul>
+      </li>
+
+      <li><a href="background.html">About Us</a></li>
+      <li><a href="promo.html">Special Promo</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="review.html">Customer Review</a></li>
+      <li><a href="booking.html">Booking</a></li>
+
+      <li>
+        <a href="contact.html">Contact Us ▾</a>
+        <ul>
+          <li><a href="https://www.tiktok.com/@roti.rice" target="_blank">TikTok</a></li>
+          <li><a href="https://www.instagram.com/rotidanrice" target="_blank">Instagram</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+</div>
+
+<!-- CONTENT -->
+<section>
+  <p>
+    To make a reservation at <strong>Roti dan Rice Restaurant</strong>,
+    please scan the QR code below and complete our booking form.
+    Our team will contact you to confirm your reservation.
+  </p>
+
+  <div class="qr-box">
+    <img src="qr.jpg" alt="QR Code Booking">
+    <p class="note">Scan this QR Code to access our booking form</p>
+  </div>
+</section>
+
+<footer>
+  <p>
+    © 2026 Roti dan Rice Restaurant. All Rights Reserved.<br>
+    Recommended Browser: Google Chrome | Resolution: 1920x1080<br>
+    Last Updated: January 2026
+  </p>
+</footer>
+
+</body>
+</html>

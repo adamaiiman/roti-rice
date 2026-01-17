@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pastries | Roti dan Rice</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    /* STICKY NAV BAR */
+    nav {
+      background: #333;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      position: relative;
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 12px;
+      display: block;
+    }
+
+    nav ul li a:hover {
+      color: #f4b41a;
+    }
+
+    /* DROPDOWN MENU */
+    nav ul li ul {
+      display: none;
+      position: absolute;
+      top: 45px;
+      left: 0;
+      background: #444;
+      list-style: none;
+      padding: 0;
+      min-width: 200px;
+    }
+
+    nav ul li ul li {
+      margin: 0;
+    }
+
+    nav ul li ul li a {
+      padding: 10px 15px;
+      font-weight: normal;
+    }
+
+    nav ul li ul li a:hover {
+      background: #f4b41a;
+      color: #000;
+    }
+
+    nav ul li:hover ul {
+      display: block;
+    }
+
+    /* CONTENT */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    /* GRID */
+    .foods-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    @media (max-width: 900px) {
+      .foods-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .foods-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* CARD */
+    .food-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .food-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    .food-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .food-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .food-card h3 {
+      margin: 15px 0 5px;
+    }
+
+    .price {
+      color: #f4b41a;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+
+    <li>
+      <a href="menu.html">Menu ▾</a>
+      <ul>
+        <li><a href="menu.html">Signature Dish</a></li>
+        <li><a href="siam.html">Thai Food</a></li>
+        <li><a href="western.html">Western</a></li>
+        <li><a href="pastries.html">Pastries</a></li>
+        <li><a href="drinks.html">Drinks</a></li>
+      </ul>
+    </li>
+
+    <li><a href="promo.html">Special Promo</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="review.html">Customer Review</a></li>
+    <li><a href="booking.html">Booking</a></li>
+
+    <li>
+      <a href="contact.html">Contact Us ▾</a>
+      <ul>
+        <li><a href="https://www.tiktok.com/@roti.rice" target="_blank">TikTok</a></li>
+        <li><a href="https://www.instagram.com/rotidanrice" target="_blank">Instagram</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<!-- PASRIES SECTION -->
+<section>
+  <h2>Pastries</h2>
+
+  <div class="foods-grid">
+
+    <div class="food-card">
+      <img src="roti1.jpg">
+      <h3>Cheese Toast</h3>
+      <p class="price">RM 5.00 / piece</p>
+    </div>
+
+    <div class="food-card">
+      <img src="roti2.jpg">
+      <h3>Cromboloni</h3>
+      <p class="price">RM 5.00 / piece</p>
+    </div>
+
+    <div class="food-card">
+      <img src="roti3.jpg">
+      <h3>Chicken Sandwich</h3>
+      <p class="price">RM 9.50 / piece</p>
+    </div>
+
+    <div class="food-card">
+      <img src="roti4.jpg">
+      <h3>Chocolate Cake</h3>
+      <p class="price">RM 4.00 / slice</p>
+    </div>
+
+    <div class="food-card">
+      <img src="roti5.jpg">
+      <h3>Cheese Cake</h3>
+      <p class="price">RM 6.00 / slice</p>
+    </div>
+
+    <div class="food-card">
+      <img src="roti6.jpg">
+      <h3>Strawberry Cake</h3>
+      <p class="price">RM 5.00 / slice</p>
+    </div>
+
+    <div class="food-card">
+      <img src="roti7.jpg">
+      <h3>Croissant</h3>
+      <p class="price">RM 7.00 / piece</p>
+    </div>
+
+    <div class="food-card">
+      <img src="roti8.jpg">
+      <h3>Toast</h3>
+      <p class="price">RM 1.00 / piece</p>
+    </div>
+
+    <div class="food-card">
+      <img src="roti9.jpg">
+      <h3>Garlic Bread</h3>
+      <p class="price">RM 12.00 (8 pieces)</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>
+    © 2026 Roti dan Rice Restaurant. All Rights Reserved.<br>
+    Recommended Browser: Google Chrome | Resolution: 1920x1080<br>
+    Last Updated: January 2026
+  </p>
+</footer>
+
+</body>
+</html>

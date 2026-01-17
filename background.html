@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About Us | Roti dan Rice</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f8f8f8;
+  line-height:1.6;
+}
+
+/* FIXED HEADER + NAV */
+.header-wrapper{
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:999;
+}
+
+/* HEADER */
+header{
+  background:#333;
+  color:#fff;
+  padding:40px 20px;
+  text-align:center;
+}
+
+header h1{
+  margin:0;
+  font-size:40px;
+}
+
+/* NAV */
+nav{background:#333;}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  padding:0;
+  margin:0;
+}
+
+nav ul li{
+  position:relative;
+  margin:0 15px;
+}
+
+nav ul li a{
+  display:block;
+  padding:10px 5px;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav ul li a:hover{color:#f4b41a;}
+
+/* DROPDOWN */
+nav ul li ul{
+  display:none;
+  position:absolute;
+  top:40px;
+  left:0;
+  background:#444;
+  list-style:none;
+  padding:0;
+  min-width:200px;
+  z-index:1000;
+}
+
+nav ul li:hover ul{display:block;}
+
+nav ul li ul li a{
+  padding:10px 15px;
+  font-weight:normal;
+}
+
+nav ul li ul li a:hover{
+  background:#f4b41a;
+  color:#000;
+}
+
+/* CONTENT OFFSET */
+section{
+  max-width:1000px;
+  margin:260px auto 30px;
+  padding:40px 20px;
+  background:#fff;
+  border-radius:8px;
+  box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+h2{
+  color:#333;
+  border-left:5px solid #f4b41a;
+  padding-left:10px;
+  margin-top:40px;
+}
+
+ul{margin-left:20px;}
+
+.justify-text{text-align:justify;}
+
+/* ORG IMAGE */
+.org-image{
+  margin-top:30px;
+  text-align:center;
+}
+
+.org-image img{
+  width:100%;
+  max-width:850px;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+.org-image p{
+  margin-top:10px;
+  font-size:14px;
+  color:#555;
+  font-style:italic;
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:12px 25px;
+  background:#f4b41a;
+  color:#000;
+  text-decoration:none;
+  border-radius:5px;
+  font-weight:bold;
+}
+
+.btn:hover{background:#e0a800;}
+
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+  color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header-wrapper">
+<header>
+  <h1>About Us</h1>
+  <p>Get to know more about our restaurant</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+
+<li>
+  <a href="menu.html">Menu ▾</a>
+  <ul>
+    <li><a href="menu.html">Signature Dish</a></li>
+    <li><a href="siam.html">Thai Food</a></li>
+    <li><a href="western.html">Western</a></li>
+    <li><a href="pastries.html">Pastries</a></li>
+    <li><a href="drinks.html">Drinks</a></li>
+  </ul>
+</li>
+
+<li><a href="background.html">About Us</a></li>
+<li><a href="promo.html">Special Promo</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="review.html">Customer Review</a></li>
+<li><a href="booking.html">Booking</a></li>
+
+<li>
+  <a href="contact.html">Contact Us ▾</a>
+  <ul>
+    <li><a href="https://www.tiktok.com/@roti.rice" target="_blank">TikTok</a></li>
+    <li><a href="https://www.instagram.com/rotidanrice" target="_blank">Instagram</a></li>
+  </ul>
+</li>
+</ul>
+</nav>
+</div>
+
+<section>
+
+<h2>Our History</h2>
+<ul class="justify-text">
+<li>
+Roti & Rice is a Malaysian-based restaurant brand specializing in halal bread and rice–focused cuisine, established with the intention of elevating everyday dining into a refined yet accessible experience. The concept originated from a simple observation: Malaysian customers consistently gravitate towards rice as a staple, yet also enjoy bakery-style bread, pastries, and Western-inspired comfort meals.
+</li>
+</ul>
+
+<h2>Vision</h2>
+<ul><li>To become a leading modern Malaysian quick-service dining brand.</li></ul>
+
+<h2>Mission</h2>
+<ul><li>To serve high-quality halal dishes with warm hospitality.</li></ul>
+
+<h2>Objectives</h2>
+<ul>
+<li>Increase customer satisfaction and loyalty.</li>
+<li>Maintain food quality and hygiene.</li>
+<li>Strengthen brand image.</li>
+</ul>
+
+<h2>Target Customers</h2>
+<ul>
+<li>Families</li>
+<li>Students</li>
+<li>Working professionals</li>
+<li>Tourists</li>
+</ul>
+
+<h2>Organizational Chart</h2>
+<div class="org-image">
+<img src="organizational-chart.jpg">
+<p>Figure: Organizational Structure of Roti & Rice Restaurant</p>
+</div>
+
+<div style="text-align:center">
+<a href="index.html" class="btn">⬅ Back to Homepage</a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Roti dan Rice Restaurant. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
